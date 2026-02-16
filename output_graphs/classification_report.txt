@@ -1,0 +1,15 @@
+CLASSIFICATION REPORT
+============================================================
+
+              precision    recall  f1-score   support
+
+      Normal     0.8636    0.6179    0.7204       123
+      Benign     0.0156    0.0909    0.0267        11
+   Malignant     0.9615    0.9375    0.9494        80
+       Adeno     0.9798    0.8083    0.8858       120
+    Squamous     0.9451    0.9556    0.9503        90
+  Large Cell     0.9273    1.0000    0.9623        51
+
+    accuracy                         0.8126       475
+   macro avg     0.7822    0.7350    0.7491       475
+weighted avg     0.9121    0.8126    0.8542       475
